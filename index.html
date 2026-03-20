@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简介</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #eaf4fc 0%, #d3e0f5 100%);
+            font-family: "隶书", "LiSu", serif;
+            padding: 20px;
+            line-height: 1.8;
+            color: #2e727d;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            border-radius: 15px;
+            background-color: rgba(240, 247, 255, 0.7);
+        }
+        
+        h1, h2, h3, h4{
+            text-align: center;
+            margin: 30px 0 20px;
+            font-weight: normal;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            color: #2e5d7d;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            color: #387e8e;
+        }
+        
+        h3 {
+            font-size: 1.8rem;
+            color: #43a087;
+        }
+        
+        h4 {
+            font-size: 1.6rem;
+            color: #4c90af;
+        }
+        
+        p {
+            font-size: 1.2rem;
+            margin: 15px 0;
+            text-align: justify;
+            padding: 0 10px;
+        }
+        
+        ul {
+            list-style-position: inside;
+            margin: 20px 0;
+            padding-left: 20px;
+        }
+        
+        li {
+            font-size: 1.3rem;
+            margin: 15px 0;
+            text-align: center;
+            font-weight: bold;
+            color: #38838e;
+        }
+        
+        .section {
+            margin: 40px 0;
+            padding: 25px;
+            border-radius: 10px;
+            background-color: rgba(245, 248, 252, 0.8);
+            transition: all 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            background-color: rgba(241, 250, 238, 0.9);
+        }
+        
+        .audio-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+        
+        .audio-overlay.visible {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        
+        .audio-prompt {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .audio-prompt button {
+            background-color: #81a5c7;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            margin-top: 15px;
+        }
+
+        .audio-prompt button:hover {
+            background-color: #2e5d7d;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.7rem; }
+            h3 { font-size: 1.5rem; }
+            p, li { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+ 
+    <div class="audio-overlay">
+        <div class="audio-prompt">
+            <p>点击播放背景音乐 釉色</p>
+            <button onclick="startMusic()">开始播放</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="profile-header">
+            <h1>个人简介</h1>
+        </div>
+
+        <div class="section">
+            <p>本人觉得自己很厉害，我是性格温和，经常调皮，喜欢说话。</p>
+            <p>就这样不完美的人，就成为了我。</p>
+            <p>是个正常人，智力还行，体力不行。</p>
+        </div>
+        
+        <h2>个人兴趣</h2>
+        <div class="section">
+            <p>玩过塔罗牌，也要玩雷诺曼，还跟视频学习过六爻，之后学梅花六爻</p>
+            <p>对音乐感兴趣，在学校钢琴室弹过钢琴，学过拇指琴，弹过吉他。</p>
+            <p>练习过笛子，但不怎么会。</p>
+            <p>我写过小说，之前写了两、三本小说。现在就留下一本</p>
+            <p>我留链接，你们可以去看看。</p>
+            <a href="https://www.kuaidianyuedu.com">快点阅读链接</a>
+            <p>搜索渊风清。一个科幻作品。不要吐槽我，当时我还只是初中生，现在断更了。</p>
+            <p>与这些相比我练时间很久的还是代码。</p>
+            <p>不论是我一开始学习的c语言，还是现在学习的前端。</p>
+            <p>对代码这些语言我都很喜欢</p>
+            <p>喜欢看红楼梦，练繁体字，有时候净下心来写一个字</p>
+        </div>
+        
+        <h3>我的高中经历</h3>
+        <div class="section">
+            <ul>
+                <li>学习</li>
+            </ul>
+            <p>我的学习就像是装b一样。你们知道怎么引起英语老师注意吗？</p>
+            <p>我就在高三引起英语老师注意了，因为我一连四道题全错</p>
+            <p>英语老师就说我记住你了</p>
+            <p>下课后我朋友做题时，说我重开吧</p>
+            <p>我不要重开</p>
+            <p>在一次市考得第一，还好都是我会的，而且考试的很简单</p>
+            <p>上数据库课时我朋友不会做题，看题目像中翻译中一样，每个字都认识，可是连起来就看不懂</p>
+            <p>我就帮了她，她下课贴着我说帮了一个大忙。</p>
+            <p>确实老师说数据库的难度仅次于c语言</p>
+            <p>但学数据库上课听讲，认真学的一点都不难。真的就比如我。</p>
+            <p>我还有时候苦恼，我计算机很好，但文化课却不行（除了语文）</p>
+            <p>这让我想起，我初中数学得了9分</p>
+            <p>我身边的朋友都没有这样。连计算机考的不好的同学都没有考过9分。</p>
+            <p>唉！</p>
+            <p>我高一高二，听数学都不想睡觉，高三换数学老师，听他讲课我真的想睡觉。</p>
+            <p>我不行了。我还把数学老师讲课录音，我怕晚上睡不着，就听数学老师讲课。</p>
+            <p>学校老师挺好的经常给我吃东西</p>
+            
+            <ul>
+                <li>生活</li>
+            </ul>
+            <p>经常打扮自己，喜欢穿中性，理工，新中式，汉服的衣服。</p>
+            <p>比较喜欢传统文化，我有时候练繁体字。都是从初中开始</p>
+            <p>喜欢戴手链和耳夹、耳骨夹、项链等等。</p>
+        </div>
+        
+        <h4>未来</h4>
+        <div class="section">
+            <ul>
+                <li>学业</li>
+            </ul>
+            <p>走一步看一步，反正我会尽力去学习</p>
+            
+            <ul>
+                <li>工作</li>
+            </ul>
+            <p>想要当程序员，就是不知道要去哪里工作</p>
+            <p>我一开始和班主任讨论过，我要找什么工作，我了解了设计软件。</p>
+            <p>我不太行。一点我没有耐心，二点我没有审美。因为我学过ps</p>
+            <p>ps就需要点设计美感，耐心。老师教ps的时候就说过没耐心的就不要做这个</p>
+            <p>工作经验我算有一点</p>
+            <p>我高二想搞钱，我进了接单的工作。我之后也是需要工作经验的。</p>
+            <p>要接单就是听课和考试</p>
+            <p>我过了，就开始接单从开始到现在就赚70到80左右，也没有怎么赚钱</p>
+            <p>不过也只是我的副业</p>
+
+            <ul>
+                <li>生活</li>
+            </ul>
+            <p>我想去中国大山南北都去玩</p>
+            <p>想去外地上班，赚钱</p>
+            <p>没完，之后继续更</p>
+        </div>
+        
+        <div class="audio-player">
+            <audio id="background-music" loop>
+                <source src="youse.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放
+            </audio>
+        </div>
+    </div>
+  
+    <script>
+        function startMusic() {
+            const audio = document.getElementById('background-music');
+            const overlay = document.querySelector('.audio-overlay');
+            
+            overlay.classList.remove('visible');
+            audio.play().catch(err => {
+                alert('请点击页面播放音乐');
+            });
+        }
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            const overlay = document.querySelector('.audio-overlay');
+            setTimeout(() => {
+                overlay.classList.add('visible');
+            }, 500);
+        });
+    </script>
+</body>
+</html>
